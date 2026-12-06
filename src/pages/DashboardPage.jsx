@@ -33,6 +33,30 @@ import { useProfileSpotlights } from "../hooks/useProfileSpotlights";
 
 const timeOptions = [
   {
+    value: "08:00",
+    label: "08:00 AM ET"
+  },
+  {
+    value: "08:30",
+    label: "08:30 AM ET"
+  },
+  {
+    value: "09:00",
+    label: "9:00 AM ET"
+  },
+  {
+    value: "09:30",
+    label: "9:30 AM ET"
+  },
+  {
+    value: "10:00",
+    label: "10:00 AM ET"
+  },
+  {
+    value: "10:30",
+    label: "10:30 AM ET"
+  },
+  {
     value: "11:00",
     label: "11:00 AM ET"
   },
